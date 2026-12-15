@@ -1,2 +1,2 @@
-#contact
-Pour rejoidre le:alphonseclervens@gmail.com
+# Contact
+Pour rejoindre le club : club@example.com
